@@ -43,7 +43,7 @@ crate-type = ["lib"]
 doom-fish-utils = { path = "../doom-fish-utils", version = ">=0.4.1, <0.5" }
 
 [dev-dependencies]
-foundation-rs = { path = "../foundation-rs", version = ">=0.1.1, <0.2" }
+foundation-rs = { path = "../foundation-rs", version = ">=0.2.4, <0.3" }
 
 [package.metadata.docs.rs]
 default-target = "aarch64-apple-darwin"
