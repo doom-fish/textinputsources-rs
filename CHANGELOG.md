@@ -4,6 +4,10 @@ This file records the changes to `textinputsources-rs`.
 
 ## [Unreleased]
 
+### Changed
+
+- Require `doom-fish-utils` 0.5.
+
 ### Fixed
 
 - The build script no longer adds the `usr/lib/swift/macosx` directory of the Xcode toolchain as an rpath. That directory does not contain the Swift runtime libraries. The build script still searches it for the static Swift compatibility libraries ([doom-fish/screencapturekit-rs#171](https://github.com/doom-fish/screencapturekit-rs/issues/171)).
